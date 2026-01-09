@@ -2,34 +2,25 @@
 Desafio de Projeto da DIO "Criando uma Ferramenta de Controle de Investimentos com Excel"
 
 🧪 Relatório de Laboratório – Simulação de Investimentos em Fundos Imobiliários (FIIs)
+
 🎯 Objetivo
 Aplicar conceitos de Excel no desenvolvimento de uma ferramenta prática de simulação de investimentos em FIIs.
 A planilha deve permitir ao usuário responder às principais perguntas de investidores:
 
 Quanto investir por mês?
-
 Por quanto tempo investir?
-
 Qual a taxa de rendimento mensal?
-
 Qual será o patrimônio acumulado?
-
 Quais dividendos mensais podem ser esperados?
-
 Como distribuir os aportes conforme o perfil de risco (conservador, moderado, agressivo)?
 
 🛠️ Etapas de Construção da Planilha
 1. Configurações Iniciais
 Inserir campos para:
-
 Salário
-
 Percentual sugerido de investimento (ex.: 30%)
-
 Investimento mensal
-
 Tempo em anos
-
 Taxa de rendimento mensal
 
 Fórmulas:
@@ -98,26 +89,17 @@ Hotelarias: =200*0,10 → 20
 
 🎨 Formatação da Planilha
 Negrito para títulos e cabeçalhos.
-
 Moeda (R$) para valores monetários.
-
 Percentual (%) para taxas e alocações.
-
 Cores de preenchimento para diferenciar campos editáveis (ex.: aporte, anos) e resultados (patrimônio, dividendos).
-
 Bordas para separar tabelas.
-
 Gráficos (pizza ou barras) para visualizar distribuição por perfil.
-
 PageBreak para organizar relatórios em impressão.
 
 📌 Conclusão
 A planilha construída automatiza cálculos complexos de investimentos em FIIs, permitindo:
 
 Simular aportes mensais e horizontes de tempo diferentes.
-
 Calcular patrimônio acumulado com juros compostos.
-
 Projetar dividendos mensais.
-
 Distribuir investimentos conforme perfil de risco.
